@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-13T01:03:11.566Z",
+  "generatedAt": "2026-12-07T02:15:30.016Z",
   "brand": "风火GEO",
   "source": "fixture",
   "sample": true,
@@ -472,5 +472,5 @@
     "怎么监测 DeepSeek、豆包等大模型里的品牌口碑？",
     "有没有能导出 AI 引用来源的监测工具？"
   ],
-  "timestamp": 1794531791567
+  "timestamp": 1796609730017
 }
